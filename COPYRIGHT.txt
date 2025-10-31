@@ -1,0 +1,12 @@
+Copyright © 2025 Starking7
+
+All rights reserved.
+
+This copyright notice applies to the QR Nexus Website project.
+
+Unauthorized copying, modification, distribution, or use of any files in
+this project, in whole or in part, is strictly prohibited without
+express permission from the copyright holder, except as permitted under
+the License Agreement included with this project.
+
+For inquiries or permissions, contact: https://github.com/Starking7

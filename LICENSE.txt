@@ -1,0 +1,47 @@
+LICENSE AGREEMENT for QR Nexus Website
+
+Last Updated: 2025-10-31
+
+This License Agreement (“Agreement”) governs the use, copying,
+distribution, and modification of the QR Nexus Website project
+(“Project”) created by Starking7 (“Licensor”). By accessing or using
+this Project, you (“User”) agree to comply with all terms outlined
+below.
+
+1.  Grant of License The Licensor grants the User a non-exclusive,
+    non-transferable, revocable license to:
+
+-   Use the Project for personal or commercial purposes
+-   Modify the Project for personal use
+-   Share or distribute the Project with proper credit to “Starking7”
+-   Use the Project files as part of larger software or website builds,
+    provided attribution remains
+
+2.  Restrictions The User may NOT:
+
+-   Sell the Project or its components as a standalone product
+-   Claim ownership or authorship of the Project
+-   Remove or alter copyright notices
+-   Redistribute modified versions without clearly stating that changes
+    were made
+-   Use the Project for illegal, harmful, or malicious purposes
+
+3.  Ownership All rights, title, and interest in the QR Nexus Website
+    remain with Starking7. No ownership rights are transferred.
+
+4.  Disclaimer of Warranty The Project is provided “AS IS”, without
+    warranties of any kind.
+
+5.  Limitation of Liability Starking7 is not liable for damages arising
+    from the use of the Project.
+
+6.  Updates & Modifications The Licensor may modify or update the
+    Project at any time.
+
+7.  Termination This Agreement terminates upon violation of its terms.
+
+8.  Governing Law This Agreement shall be governed by the laws of the
+    user’s local jurisdiction.
+
+9.  Acceptance By downloading, using, modifying, or distributing the QR
+    Nexus Website, the User agrees to this Agreement.
